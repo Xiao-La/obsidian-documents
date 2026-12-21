@@ -5,7 +5,7 @@
 $$
 \frac{Q^{2}}{2C}+ \frac{1}{2}Li^{2}=U
 $$
-这是一个关于 $q$ 的二阶微分方程（假定电流流进正极板，才有 $i=\frac{\mathrm{d}Q}{\mathrm{d}t}$），类似与弹簧振子。那么有
+这是一个关于 $q$ 的二阶微分方程（假定电流流进正极板，才有 $i=\frac{\mathrm{d}Q}{\mathrm{d}t}$），类似于弹簧振子。那么有
 $$
 q=Q\cos(\omega t+\phi)
 $$

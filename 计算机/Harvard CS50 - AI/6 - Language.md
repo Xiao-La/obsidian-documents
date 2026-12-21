@@ -36,7 +36,7 @@ To do text classification, we can use Naive Bayes:
 $$
 P(a\lvert b)= \frac{P(a)P(b\rvert a)}{P(b)}
 $$
-E.g. we have to classes, positive and negative. We first separate the sentence into words $w_{1},w_{2},\dots,w_{n}$. And **we assume the words are conditionally independent given the class.**
+E.g. we have two classes, positive and negative. We first separate the sentence into words $w_{1},w_{2},\dots,w_{n}$. And **we assume the words are conditionally independent given the class.**
 Then the probability that the sentence is positive is:
 $$
 P(\text{positive} \lvert w_{1},w_{2},\dots,w_{n})= \frac{P(\text{positive})P(w_{1}\rvert \text{positive})\dots P(w_{n}\lvert \text{positive})}{\sum_{c\in\{\text{positive},\text{negative}\}}P(c)\prod_{i=1}^n P(w_i\rvert c)}

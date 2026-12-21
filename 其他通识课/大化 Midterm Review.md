@@ -163,8 +163,8 @@ Exception $\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^1}$
 
 **Metals, nonmetals and metalloids**
 - Metals: lustrous, malleable;  oxides tend to be basic
-- Nonmentals: dull; gain electron
-- Metals and nonmentals tend to form ionic compound
+- Nonmetals: dull; gain electron
+- Metals and nonmetals tend to form ionic compound
 
 **Groups**
 - Alkali metals, Alkaline earth metals, Boron group, Carbon group, Nitrogen group, Chalcogens, Halogens, noble gases

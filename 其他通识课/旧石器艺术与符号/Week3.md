@@ -17,8 +17,8 @@ Symbols in the past
 
 Can apes learn language?
 - Non-verbal ;
-- sign language (gorilla"koko", "reportedlly" use displacement and abstract concepts); 
-- lexigrams (abstract image representing a word) (bonobos "kanzi") Kanzi understand opken English.
+- sign language (gorilla"koko", "reportedly" use displacement and abstract concepts);
+- lexigrams (abstract image representing a word) (bonobos "kanzi") Kanzi understand spoken English.
 - Human communication is uniquely complex
 
 ## Academic papers

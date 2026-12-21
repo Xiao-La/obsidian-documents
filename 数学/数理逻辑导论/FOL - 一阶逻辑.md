@@ -163,7 +163,7 @@ $$
 这里记号 $\vDash$ 表示蕴含。
 
 在 FOL 中，一个公式 $\alpha$ 是：
-- 永真的（Valid）：$\mathcal{I}_{E}\vDash\alpha$ 对任意 $\mathcal{I},E$。类似与 PL 中的永真式（Tautology）
+- 永真的（Valid）：$\mathcal{I}\vDash_{E}\alpha$ 对任意 $\mathcal{I},E$。类似于 PL 中的永真式（Tautology）
 - 可满足的（Satisfiable）：存在一组诠释和环境满足 $\alpha$。
 - 不可满足的（Unsatisfiable）：不存在诠释和环境满足 $\alpha$。
 $\varnothing\vDash\alpha$ 表示 $\alpha$ 是正当的/永真式。

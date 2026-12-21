@@ -61,7 +61,7 @@ $$
 由于 $W=0$，有
 
 $$
-\Delta E_{\mathrm{int}}=Q+W=Q=nC_{v}\Delta T
+\Delta E_{\mathrm{int}}=Q-W=Q=nC_{v}\Delta T
 $$
 若摩尔定容热容 $C_v$ 为常数，内能可写为
 $$

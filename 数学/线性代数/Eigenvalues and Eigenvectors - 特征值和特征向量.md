@@ -12,7 +12,7 @@ $$\det(A-\lambda I)=0$$
 称 $f(\lambda)=\det(A-\lambda I)$ 为特征多项式（Characteristic polynomial），方程 $f(\lambda)=0$ 为特征方程（Characteristic Equation），是一个关于 $\lambda$ 的 $n$ 次方程。
 解这个方程，就可以得到所有 $\lambda$；再回代求解 $\boldsymbol{x}$，那么对每个 $\lambda_{i}$，$\boldsymbol{x}$ 就落在 $A-\lambda_{i} I$ 的零空间中。
 
-几何意义 ：经过  $A$ 代表的线性变换后，于原来的向量共线的向量就是特征向量。如果是投影矩阵，几何意义就比较明显。
+几何意义 ：经过  $A$ 代表的线性变换后，与原来的向量共线的向量就是特征向量。如果是投影矩阵，几何意义就比较明显。
 
 定义矩阵 $A$ 的迹（trace）为其对角线之和：
 $$

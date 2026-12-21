@@ -111,19 +111,19 @@ $\leftrightarrow$ 的真值表：
 
 | Equivalence | Name |
 | --- | --- |
-| $p \land T \equiv p$<br>$p \lor F \equiv p$ | Identity laws<br>恒等率 |
-| $p \lor T \equiv T$<br>$p \land F \equiv F$ | Domination laws<br>支配率 |
-| $p \lor p \equiv p$<br>$p \land p \equiv p$ | Idempotent laws<br>幂等率 |
-| $\neg(\neg p) \equiv p$ | Double negation laws<br>双非率 |
-| $p \lor q \equiv q \lor p$<br>$p \land q \equiv q \land p$ | Commutative laws<br>交换率 |
+| $p \land T \equiv p$<br>$p \lor F \equiv p$ | Identity laws<br>恒等律 |
+| $p \lor T \equiv T$<br>$p \land F \equiv F$ | Domination laws<br>支配律 |
+| $p \lor p \equiv p$<br>$p \land p \equiv p$ | Idempotent laws<br>幂等律 |
+| $\neg(\neg p) \equiv p$ | Double negation laws<br>双非律 |
+| $p \lor q \equiv q \lor p$<br>$p \land q \equiv q \land p$ | Commutative laws<br>交换律 |
 
 | Equivalence | Name |
 | --- | --- |
-| $(p \lor q) \lor r \equiv p \lor (q \lor r)$<br>$(p \land q) \land r \equiv p \land (q \land r)$ | Associative laws<br>结合率 |
-| $p \lor (q \land r) \equiv (p \lor q) \land (p \lor r)$<br>$p \land (q \lor r) \equiv (p \land q) \lor (p \land r)$ | Distributive laws<br>分配率 |
-| $\neg(p \land q) \equiv \neg p \lor \neg q$<br>$\neg(p \lor q) \equiv \neg p \land \neg q$ | De Morgan’s laws<br>德摩根率 |
-| $p \lor (p \land q) \equiv p$<br>$p \land (p \lor q) \equiv p$ | Absorption laws<br>吸收率 |
-| $p \lor \neg p \equiv T$<br>$p \land \neg p \equiv F$ | Negation laws<br>否定率 |
+| $(p \lor q) \lor r \equiv p \lor (q \lor r)$<br>$(p \land q) \land r \equiv p \land (q \land r)$ | Associative laws<br>结合律 |
+| $p \lor (q \land r) \equiv (p \lor q) \land (p \lor r)$<br>$p \land (q \lor r) \equiv (p \land q) \lor (p \land r)$ | Distributive laws<br>分配律 |
+| $\neg(p \land q) \equiv \neg p \lor \neg q$<br>$\neg(p \lor q) \equiv \neg p \land \neg q$ | De Morgan’s laws<br>德摩根律 |
+| $p \lor (p \land q) \equiv p$<br>$p \land (p \lor q) \equiv p$ | Absorption laws<br>吸收律 |
+| $p \lor \neg p \equiv T$<br>$p \land \neg p \equiv F$ | Negation laws<br>否定律 |
 
 | Equivalence | Name |
 | --- | --- |
@@ -382,7 +382,7 @@ $$
 \perp
 \end{aligned}}}{\alpha}
 $$
-- 排中律（Law of Excluded Middle, Tertiam non datur）
+- 排中律（Law of Excluded Middle, Tertium non datur）
 $$
 \frac{}{(\alpha \lor(\neg \alpha))}
 $$

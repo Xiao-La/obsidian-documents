@@ -146,7 +146,7 @@ $$
 \begin{aligned}
 V&=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\
 &=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\
-&\xlongequal{r\gg d} kq \frac{\mathrm{d}\cos\theta}{r^{2}}\\
+&\xlongequal{r\gg d} kq \frac{d\cos\theta}{r^{2}}\\
 &= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}
 \end{aligned}
 $$

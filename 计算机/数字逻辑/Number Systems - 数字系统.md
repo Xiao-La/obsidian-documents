@@ -9,7 +9,7 @@
 编码（Codes）：比特的组合。
 数字系统（Digital Systems）：处理数字信号或数据的系统。
 ![[Number Systems.png|428]]
-Physical Layer -> transistor -> logic gate -> mircroarchitecture -> system
+Physical Layer -> transistor -> logic gate -> microarchitecture -> system
 
 ## 数字系统
 
@@ -155,7 +155,7 @@ Error-Detecting Code：
 ## 2 进制
 
 为了表示 $0110_{2}$ （$6_{10}$）的相反数：
-原码（Signed Magnitude）：符号位+符值： $1|110$，第一位表示符号为负，剩下不变。
+原码（Signed Magnitude）：符号位+数值： $1|110$，第一位表示符号为负，剩下不变。
 反码（1's complement / Diminished radix complement）：$1001$  按位取反。
 补码（2's complement / Radix Complement）： $1010$，按位取反再加一。
 

@@ -19,7 +19,7 @@ $$
 - 对分子为多项式，分母为二次式的平方根的形式，有如下的恒等式：$$\int \frac{P_{n}(x)}{\sqrt{ ax^2+bx+c }}\,\mathrm{d}x=Q_{n-1}(x)\sqrt{ ax^2+bx+c }  + \int \frac{K}{\sqrt{ ax^2+bx+c } }\,\mathrm{d}x$$ 其中 $P_{n}$ 为一个 $n$ 次多项式，$Q_{n-1}$ 为一个 $n-1$ 次多项式，可以通过待定系数法确定。这个恒等式可以通过求导证明。
 - 对于这个形式，使用倒数代换 $u=\frac{1}{ax+b}$ 往往能消掉一次项：
   $$
-\int \frac{1}{(ax+b)\sqrt{ cx^2+\mathrm{d}x+e }}\,\mathrm{d}x
+\int \frac{1}{(ax+b)\sqrt{ cx^2+dx+e }}\,\mathrm{d}x
 $$
 - 以下公式最好直接背，因为三角换元容易造成难以处理的绝对值：
   $$
@@ -63,8 +63,19 @@ $$
 \int f(x)\,\mathrm{d}x=xf(x)-\int x\,\mathrm{d}f(x)
 $$
 也就是说如果一个函数的反函数容易积分，则分部积分法可用。
-表格法：
-![[Integral-1.png]]
+表格法：例如 $\int x^{2}e^{x}\,\mathrm{d}x$，取 $u=x^{2},v=e^{x}$，把 $u$ 一直求导到 $0$，$v$ 一直积分：
+
+| $u$ 及其导数 | 符号 | $v$ 及其积分 |
+| --- | --- | --- |
+| $x^{2}$ | $+$ | $e^{x}$ |
+| $2x$ | $-$ | $e^{x}$ |
+| $2$ | $+$ | $e^{x}$ |
+| $0$ |  | $e^{x}$ |
+
+每行的 $u$ 乘下一行的 $v$，符号正负交替：
+$$
+\int x^{2}e^{x}\,\mathrm{d}x=x^{2}e^{x}-2xe^{x}+2e^{x}+C
+$$
 ### 部分分式（Integration Using Partial Fractions）
 
 当 $F(x)$ 的次数小于 $G(x)$ 时，可以将这个有理分式拆开：

@@ -65,7 +65,7 @@ More nodes/layers -> more accurate / more likely overfitting
 
 A tool developed by google to play with neural networks.
 
-### Computer Vison
+### Computer Vision
 
 Recognize images.
 

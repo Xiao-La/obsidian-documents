@@ -72,13 +72,13 @@ $$ \delta = L_1 - L_2 = \Delta L $$
 **路径差公式的几何推导 (关键前提: $D \gg d$)**
 当屏幕很远时，两束光线近似平行。
 由缝距 $d$ 与出射角 $\theta$ 构成的直角三角形得出几何路径差：
-$$ \Delta L = \mathrm{d} \sin\theta $$
+$$ \Delta L = d \sin\theta $$
 
 *   **第 $m$ 级明纹 (Bright):**
-    $$ \mathrm{d} \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots) $$
+    $$ d \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots) $$
     *(求角度: $\theta = \arcsin(\frac{m\lambda}{d})$) *
 *   **第 $m$ 级暗纹 (Dark):**
-    $$ \mathrm{d} \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots) $$
+    $$ d \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots) $$
     *(注意：$m=1$ 是第二暗纹，因为它从 $m=0$ 的第一暗纹开始算)*
 
 小角度近似：$\sin\theta =\tan\theta=\frac{y}{D}$
@@ -91,7 +91,7 @@ $$ \Delta L = \mathrm{d} \sin\theta $$
     $$ I = 4I_0 \cos^2\left(\frac{\phi}{2}\right) $$
     *(其中 $I_0$ 是单缝的光强，最大光强为 $4I_0$)*
 *   **从屏幕几何角度 $\theta$ 计算相位差 $\phi$：**
-    $$ \phi = \frac{2\pi}{\lambda} (\mathrm{d} \sin\theta) $$
+    $$ \phi = \frac{2\pi}{\lambda} (d \sin\theta) $$
 
 ### 薄膜干涉
 
@@ -133,7 +133,7 @@ $$ \text{总光程差} \Delta L = 2L n_{薄膜} \pm \Delta_{附加} $$
 ![[Optics - 光学-6.png|448]]
 ![[Optics - 光学-5.png]]
 
-**易错：** 单缝衍射的 $a \sin\theta = m\lambda$ 算出的是**暗纹**！（双缝干涉中 $\mathrm{d} \sin\theta = m\lambda$ 算出的是亮纹）。
+**易错：** 单缝衍射的 $a \sin\theta = m\lambda$ 算出的是**暗纹**！（双缝干涉中 $d \sin\theta = m\lambda$ 算出的是亮纹）。
 *   **公式：** $$ \sin\theta = \frac{m\lambda}{a} $$
 *   **取值要求：** $m = \pm 1, \pm 2, \pm 3, \dots$ **(绝对没有 $m=0$)**。
 *   **中央明纹特点：** 位于由 $m=-1$ 和 $m=+1$ 两个暗纹夹住的区域内，比其他任何旁瓣都要宽一倍，且亮度极高。
@@ -155,11 +155,11 @@ $$ I = I_0 \left[ \frac{\sin(\beta/2)}{\beta/2} \right]^2 = I_0 \left[ \frac{\si
 *   **核心图像概念：** 真实的双缝图案本质上是 **“干涉纹被包在衍射轮廓之中”**。
 *   **总光强组合公式：**
     $$ I(\theta) = I_m \cdot \underbrace{(\cos^2 \beta)}_{\text{理想双缝干涉}} \cdot \underbrace{\left(\frac{\sin\alpha}{\alpha}\right)^2}_{\text{单缝衍射 (包络线)}}$$
-    *   $\beta = \frac{\pi\,\mathrm{d} \sin\theta}{\lambda}$ （其中 $d$ 为双缝间距）
+    *   $\beta = \frac{\pi d \sin\theta}{\lambda}$ （其中 $d$ 为双缝间距）
     *   $\alpha = \frac{\pi a \sin\theta}{\lambda}$ （其中 $a$ 为单缝宽度）
 *   缺级现象分析
     当本该出现**干涉极大值**的地方，碰巧是**单缝衍射的极小值（暗纹=光强归零）** 时，该级干涉明纹将消失不显示。
-    *   干涉明纹条件：$\mathrm{d} \sin\theta = m_i \lambda$
+    *   干涉明纹条件：$d \sin\theta = m_i \lambda$
     *   衍射暗纹条件：$a \sin\theta = m_d \lambda$
     *   **缺级条件公式：** 联立二者消去 $\sin\theta/\lambda$，得到关系式：
         $$ m_i = \frac{d}{a} m_d  \quad (m_d = 1, 2, 3 \dots)$$

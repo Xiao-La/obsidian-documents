@@ -55,7 +55,7 @@ For classification problems, it is a **0-1 Loss Function:**
 $$
 L(\text{actual}, \text{predicted}) = \begin{cases}
 0 & \text{if actual = predicted} \\
-1 & \text{otehrwise}
+1 & \text{otherwise}
 \end{cases}
 $$
 For regression problems, it may be:

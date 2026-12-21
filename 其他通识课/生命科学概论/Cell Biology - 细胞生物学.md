@@ -24,7 +24,7 @@ Energy Carrier ATP
 - Cell Respiration (细胞呼吸)
 
 Autophagy（细胞自噬）
-- Relate diseases: Neurodegeneration（神经退行性变）, Cancer, Infection, Metabolic disease, Aging
+- Related diseases: Neurodegeneration（神经退行性变）, Cancer, Infection, Metabolic disease, Aging
 - Autophagosomes（自噬小体）
 
 Electron microscopy (EM, 电子显微镜)
@@ -45,7 +45,7 @@ Endocytosis (内吞作用)
 - Pinocytosis (胞饮作用): Uptake of extracellular fluid and dissolved solutes; often non-specific
 - Phagocytosis (吞噬作用): Receptor, Happens in specific types of cells, e.g. macrophages (巨噬细胞) and neutrophils (中性粒细胞).
 - Clathrin-Mediated Endocytosis (网格蛋白介导的内吞作用)
-- Receptor-Mediated Endocytosis (受体介导的内吞作用）
+- Receptor-Mediated Endocytosis (受体介导的内吞作用)
 
 Proteins
 - Posttranslational Sorting (翻译后分选)
@@ -53,7 +53,7 @@ Proteins
 
 Secretion (分泌)
 
-Endoplasmic ReticulumER（内质网）
+Endoplasmic Reticulum, ER（内质网）
 -  Rough ER
 - Smooth ER
 ### Cancer

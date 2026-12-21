@@ -29,7 +29,7 @@ Function Simulated-Annealing (_problem_, _max_):
 
 Local search can be used to solve TSP problem.
 
-## Linear Programing
+## Linear Programming
 
 - Minimize $c_{1}x_{1}+\dots+c_{n}x_{n}$.
 - With constraints of form $a_{1}x_{1}+\dots+a_{n}x_{n}\leq b$ or $a_{1}x_{1}+\dots+a_{n}x_{n}=b$.
@@ -73,7 +73,7 @@ Graph of constraints : use a graph to express the constraints
 
 ![[3 - Optimization.png|422]]
 
-An edge connecting A and B - binary constriant $(A,B)$
+An edge connecting A and B - binary constraint $(A,B)$
 Node consistency - unary constraint for $A$ - remove some values from $A$ 's domain
 Arc consistency - binary constraint - edge
 

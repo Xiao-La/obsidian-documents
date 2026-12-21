@@ -70,11 +70,11 @@ $$
 
 **可以证明，产生共振的必要条件是硬边界都在节点，软边界都在波腹**。
 
-两边都是硬边界的情况，需要 $L=n \frac{\lambda}{2}$ 形成共振：
+1. 两边都是硬边界的情况，需要 $L=n \frac{\lambda}{2}$ 形成共振：
 ![[Wave-3.png]]
 2. 一边是硬边界一边是软边界的情况，需要 $L=\frac{\lambda}{4} + \frac{\lambda}{2} n$，即 $\lambda=\frac{4L}{m}(m=1,3,5\dots)$ 的情况：
 ![[Wave-4.png]]
 3. 两边都是软边界的情况，需要 $L=n \frac{\lambda}{2}$：
 ![[Wave-5.png]]
 
-注意，所谓 $\text{nth harmonic}$ ，可以理解成谐波的频率 $f_{n}=nf_{1}$，其中 $f_{1}$ 为 $\text{Foundamental Frequency}$；所谓 $\text{nth lowest harmonic}$，对一边硬边界一边软边界的情况，则取第 $n$ 个可以形成谐波的频率。
+注意，所谓 $\text{nth harmonic}$ ，可以理解成谐波的频率 $f_{n}=nf_{1}$，其中 $f_{1}$ 为 $\text{Fundamental Frequency}$；所谓 $\text{nth lowest harmonic}$，对一边硬边界一边软边界的情况，则取第 $n$ 个可以形成谐波的频率。

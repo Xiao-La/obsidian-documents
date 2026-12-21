@@ -76,7 +76,7 @@ $$
 当然，根据定义，也可以去直接把二次多项式给 Complete the square 来判断。
 这里你会发现，若 $A=LDU$，则 $\boldsymbol{x}^{\top}A\boldsymbol{x}=\sum d_{i}y_{i}^{2}$，这里 $\boldsymbol{y}=L^{\top}\boldsymbol{x}$，$y_i$ 为 $\boldsymbol{y}$ 的第 $i$ 个分量，且 $d_{i}$ 为第 $i$ 个主元。这就是配方之后的结果！所以配方和高斯消元的过程其实是对应的。
 
-将一个对称矩阵称为半正定的（Semipositive Definite），若
+将一个对称矩阵称为半正定的（Positive Semidefinite），若
 $$
 \boldsymbol{x}^{\top}A\boldsymbol{x}\geq 0\forall \boldsymbol{x}
 $$
@@ -152,7 +152,7 @@ $$
 $$
 x^{2}+y^{2}-z^{2}= 1
 $$
-- 若特征值一正两负，如 $\lambda_{1}>0,\lambda_{2},\lambda_{3}<0$，则为双叶双曲面 （Hyperboloid of Two Sheet）。
+- 若特征值一正两负，如 $\lambda_{1}>0,\lambda_{2},\lambda_{3}<0$，则为双叶双曲面 （Hyperboloid of Two Sheets）。
 $$
 x^{2}-y^{2}-z^{2}=1
 $$
@@ -286,7 +286,7 @@ $$
 
 极分解（Polar Decomposition）：任何实方阵 $A$ 可以分解成 $A=QS$，其中 $Q$ 是正交矩阵，$S$ 是对称的半正定的矩阵。
 （$A=U\Sigma V^{\top}=(UV^{\top})(V\Sigma V^{\top})=QS$）
-类比 $z=re^{i\theta}$。这里 $S$ 类似于  $r$，$Q$ 类似与 $e^{i\theta}$。
+类比 $z=re^{i\theta}$。这里 $S$ 类似于  $r$，$Q$ 类似于 $e^{i\theta}$。
 
 有效秩（Effective Rank）：直接对 $A$ 做 SVD，并按照相对于最大奇异值的容差判断数值秩。形成 $A^{\top}A$ 会平方条件数，使较小奇异值更难准确分辨。
 

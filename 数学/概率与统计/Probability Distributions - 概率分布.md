@@ -51,7 +51,7 @@ $$P(X=x)=\lim_{ n \to \infty } \binom{n}{x}\left( \frac{\lambda}{n} \right)^{x}\
 
 **超几何分布（Hypergeometric）：** $X\sim h(n,N,M)$。从含 $M$ 个成功元素的 $N$ 个元素中，不放回抽取 $n$ 个，$X$ 为抽到的成功元素数；$\max(0,n-(N-M))\leq k\leq\min(n,M)$。
 $$
-P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{M}{n}}
+P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{N}{n}}
 $$
 **负二项分布（Negative binomial）** $X\sim\text{Nb}(r,p)$。$X$ 表示直到第 $r$ 次成功所需的总试验次数，$k=r,r+1,\dots$。
 $$

@@ -48,7 +48,7 @@
 
 Proof by loop invariant （通过循环不变量证明）
 - 循环不变量：在循环的过程中，一个永远正确的陈述，可以反映算法的进度。
-- 类似与数学归纳法，我们先说明这个循环不变量在初始时是正确的（Initialisation），再说明 $i$ 次迭代中正确可推第 $i+1$ 次迭代中正确（Maintenance），最后说明算法结束时这个循环不变量可以推出算法正确（Termination）
+- 类似于数学归纳法，我们先说明这个循环不变量在初始时是正确的（Initialisation），再说明 $i$ 次迭代中正确可推第 $i+1$ 次迭代中正确（Maintenance），最后说明算法结束时这个循环不变量可以推出算法正确（Termination）
 - 例如，对于插入排序，循环不变量可以是：
 >  在每次迭代开始时，子数组 $A[1\dots j-1]$ 包含了原数组 $A[1\dots j-1]$ 的所有元素，且是排好序的。
 - 通过说明 Initialisation, Maintenance, Termination 即可证明。

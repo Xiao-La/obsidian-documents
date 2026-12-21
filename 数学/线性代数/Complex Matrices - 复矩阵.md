@@ -74,7 +74,6 @@ $$
 **定理：实对称矩阵可以被对角化分解为 $A=Q\Lambda Q^{\top}$ 的形式，其中 $Q$ 是一个正交矩阵（列为特征向量），$\Lambda$ 是一个对角矩阵。**
 - 实对称矩阵是埃尔米特矩阵，因此若特征值两两不同，可得特征向量两两垂直。再标准化一下就得到 $S=Q$，由于 $Q^{\top}Q=I$，就得到上面的形式。
 **进一步的，实对称矩阵可以写成一维投影矩阵（投影到每个特征向量上）的线性组合。**
--
 $$
 A=Q\Lambda Q^{\top}=\begin{bmatrix}
 \boldsymbol{x}_{1} & \dots & \boldsymbol{x}_{n}
@@ -166,7 +165,7 @@ $$
 - $A\boldsymbol{x}=\lambda \boldsymbol{x}\implies B(M^{-1}\boldsymbol{x})=M^{-1}AMM^{-1}\boldsymbol{x}=M^{-1}A\boldsymbol{x}=\lambda(M^{-1}\boldsymbol{x})$。
 - 另一种解释：$\det(B-\lambda I)=\det(M^{-1}AM-\lambda I)=\det(M^{-1}(A-\lambda I)M)=\det(A-\lambda I)$。
 
-相似矩阵的集合意义：$A\sim B$ 可以解释成它们代表相同的线性变换 $T:\mathbb{R}^n\to \mathbb{R}^n$，只是用不同的基 $V=\begin{bmatrix}\boldsymbol{v}_{1} & \dots & \boldsymbol{v}_{n} \end{bmatrix}$ 和 $W=\begin{bmatrix}\boldsymbol{w}_{1} & \dots & \boldsymbol{w}_{n}\end{bmatrix}$，且有：
+相似矩阵的几何意义：$A\sim B$ 可以解释成它们代表相同的线性变换 $T:\mathbb{R}^n\to \mathbb{R}^n$，只是用不同的基 $V=\begin{bmatrix}\boldsymbol{v}_{1} & \dots & \boldsymbol{v}_{n} \end{bmatrix}$ 和 $W=\begin{bmatrix}\boldsymbol{w}_{1} & \dots & \boldsymbol{w}_{n}\end{bmatrix}$，且有：
 $$
 W=VM
 $$

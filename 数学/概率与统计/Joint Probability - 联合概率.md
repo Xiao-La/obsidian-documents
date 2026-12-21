@@ -214,7 +214,7 @@ f_{Z}(z)= \begin{cases}
 $$
 这个分布就叫伽马分布（Gamma distribution），记作 $\mathrm{Gamma}(r,\lambda)$.
 
-再比如，若 $X_{1},X_{2}, \dots, X_{n}$ 满足 $X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})$，那么
+再比如，若 $X_{1},X_{2}, \dots, X_{n}$ 相互独立，且满足 $X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})$，那么
 $$
 \sum _{i=1}^{n}a_{i}X_{i}\sim N\left( \sum _{i=1} ^{n}a_{i}\mu _{i}, \sum _{i=1}^{n} a_{i}^{2} \sigma _{i}^{2}\right)
 $$
@@ -294,7 +294,7 @@ $$
 N(\boldsymbol{0},\boldsymbol{I})
 $$
 
-**性质 1：** 若 $\begin{bmatrix}X_{1} \\  X_{2}\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})$，那么 $X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})$，且 $\rho _{XY}=\rho$。
+**性质 1：** 若 $\begin{bmatrix}X \\  Y\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})$，那么 $X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})$，且 $\rho _{XY}=\rho$。
 
 **性质 2：** 对于二元正态分布，若 $X,Y$ 不相关，那么 $X,Y$ 相互独立。(多元正态分布中，变量之间只存在线性关系)
 - 注意，这个“相关推独立”需要 $(X,Y)$ 服从**二元正态分布**。如果 $X,Y$ 只是各自服从正态，不会有这个结论。

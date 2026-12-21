@@ -21,7 +21,7 @@ a_{m1} & a_{m2} & \dots & a_{mn}
 上述关系通常可以用分块矩阵的形式简记为：
 $$T(\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \dots, \boldsymbol{\alpha}_n) = (\boldsymbol{\beta}_1, \boldsymbol{\beta}_2, \dots, \boldsymbol{\beta}_m) A$$
 
-矩阵表示的意义：如果 $V$ 中的向量 $\boldsymbol{v}$ 在基 $\alpha$ 下的坐标列向量为 $\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}$；其像 $T(\boldsymbol{v})$ 在 $W$ 的基 $\beta$ 下的坐标列向量为 $\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}$。那么，抽象的线性变换 $T(\boldsymbol{v})$ 等价于其坐标向的矩阵乘法 $\boldsymbol{y} = A\boldsymbol{x}$。
+矩阵表示的意义：如果 $V$ 中的向量 $\boldsymbol{v}$ 在基 $\alpha$ 下的坐标列向量为 $\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}$；其像 $T(\boldsymbol{v})$ 在 $W$ 的基 $\beta$ 下的坐标列向量为 $\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}$。那么，抽象的线性变换 $T(\boldsymbol{v})$ 等价于其坐标向量的矩阵乘法 $\boldsymbol{y} = A\boldsymbol{x}$。
 
 
 

@@ -102,7 +102,7 @@ $$
 
 ## 数学定义与证明（Mathematical Definitions and Proof）
 
-- 归纳定义（Inductive Definiton）。例如定义 $\mathbb{N}$：$0\in \mathbb{N}$，且 $n \in \mathbb{N}\implies n+1 \in \mathbb{N}$，且只有前两个规则产生的元素才属于 $\mathbb{N}$。
+- 归纳定义（Inductive Definition）。例如定义 $\mathbb{N}$：$0\in \mathbb{N}$，且 $n \in \mathbb{N}\implies n+1 \in \mathbb{N}$，且只有前两个规则产生的元素才属于 $\mathbb{N}$。
 - 归纳证明（Proof by Induction）。若要证明 $P(x) \forall x$：
   - 先证明 $P(n_{0})$ 成立（Base case）。
   - 归纳假设：对任意 $k\geq n_0$，假设 $P(k)$ 成立。

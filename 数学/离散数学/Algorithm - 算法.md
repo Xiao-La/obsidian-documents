@@ -93,7 +93,7 @@ $$
 xy=\exp(\log x+\log y)
 $$
 
-**多项式时间归约（Polynomial-Time Reduction）**： 设有问题 $L_{1},L_{2}$，那么 $L_{1}$ 到 $L_{2}$ 的一个多项式时间归约，是一个可在多项式时间内计算的变换 $f$，使得 $f$ 把 $L_{1}$ 的任一 yes-input 映射到 $L_{2}$ 的一个 yes-input，把 $L_{1}$ 的任一 no-input 映射到 $L_{2}$ 的一个 no-input，
+**多项式时间归约（Polynomial-Time Reduction）**： 设有问题 $L_{1},L_{2}$，那么 $L_{1}$ 到 $L_{2}$ 的一个多项式时间归约，是一个可在多项式时间内计算的变换 $f$，使得 $f$ 把 $L_{1}$ 的任一 yes-input 映射到 $L_{2}$ 的一个 yes-input，把 $L_{1}$ 的任一 no-input 映射到 $L_{2}$ 的一个 no-input。
 ![[Algorithm - 算法-1.png|497]]
 记作：
 $$
@@ -121,3 +121,82 @@ $$
 
 假如 $\mathrm{P}\neq{}\mathrm{NP}$，那么可以画这样一个集合关系图：
 ![[Algorithm - 算法-3.png|418]]
+### 近似算法（Approximation Algorithm）
+
+对于 NP 问题，有时可以在较快的时间内找到一个近似解。
+
+### SAT 问题
+
+可满足性问题（Satisfiable / SAT Problem）：是否存在一组赋值，能使得一个布尔表达式为真。
+- CNF（Conjunctive Normal Form, 括号之间是 $\land$） / DNF（Disjunctive Normal Form, 括号之间是 $\lor$）
+- 2-CNF：括号里面是两个 literal。例如 $(x\lor y)\land(\neg x\lor y)\land(x\lor \neg y)$.
+- k-CNF：$f_{1}\land f_{2}\land \dots \land f_{n}$，其中 $f_i = y_{i,1} \lor y_{i,2} \lor \cdots \lor y_{i,k}$。
+
+kSAT：判定一个 k-CNF 是否是可满足的。
+2SAT 属于 P。图论建模：建立一个图，每个顶点表示一个 literal（变量或变量的否定），且
+$$
+(x,y)\in E \leftrightarrow \exists \text{ a clause }(\neg x\lor y)
+$$
+注意到，如果有边 $(x,y)$，那么就会有边 $(\neg y,\neg x)$。
+**定理。** 一个 2-CNF $f$ 是不可满足的，当且仅当存在一个变量 $x$ 使得，存在一条从 $x$ 到 $\neg x$ 的路径且存在一条从 $\neg x$ 到 $x$ 的路径。证明：
+- “当”：存在路径 $p_{1}:x\to\dots\to \neg x$，$p_{2}:\neg x\to\dots\to x$。对于任意赋值 $\rho$，若 $\rho(x)=T$，那么 $p_{1}$ 上就存在一条边 $(\alpha, \beta)$ 使得 $\rho(\alpha)=T,\rho(\beta)=F$，于是 clause $(\neg \alpha \lor \beta)$ 就为 $F$，于是不可满足。若 $\rho(x)=F$，那么 $p_{2}$ 上就存在这样的边，于是也不可满足。
+- “仅当”：通过逆否命题证明。如果不存在这样的路径，那么存在这样的算法来找到一组满足 $f$ 的赋值：不断找到还没有赋值的 literal $\alpha$，如果没有从 $\alpha$ 到 $\neg \alpha$ 的路径，就从 $\alpha$ 出发，把所有可到达的顶点都设为 $T$，把对应的 negation 设为 false。
+- 这样的算法是良定义的，因为不会同时存在从 $x$ 到 $y$ 与 $\neg y$ 的路径。若同时存在，那么就存在 $x$ 到 $\neg y$ 与 $\neg y$ 到 $\neg x$ 的路径，于是有 $x$ 到 $\neg x$ 的路径，矛盾！
+这个定理也就相当于：可满足等价于对于任意变量 $x$，从 $x$ 到 $\neg x$ 的路径和从 $\neg x$ 到 $x$ 的路径不同时存在。
+于是这个判定问题也就相当于对于每个变量去判定是否同时存在 $x$ 到 $\neg x$ 和 $\neg x$ 到 $x$ 的路径。这些判定都是多项式时间内可以完成的。故 2SAT 属于 P。
+
+Cook's Theorem：
+$$\mathrm{SAT} \in NPC$$
+特别的，$3\mathrm{SAT}\in NPC$。我们会用这个来证明一些问题是 NPC 的：只需证明一个问题属于 NP，且 3SAT 可以归约到它。
+
+### DCLIQUE 问题
+
+clique：$G$ 的一个完全子图。
+CLIQUE 问题：找到一个图的最大的 clique。
+DCLIQUE 问题：给定一个无向图 $G$ 和整数 $k$，判定是否 $G$ 有一个大小为 $k$ 的 clique。
+**定理：** $\mathrm{DCLIQUE}\in NPC$。
+- 证明 $\mathrm{DCLIQUE}\in NP$：证书 certificate 就是一个顶点集 $V'\subseteq V$，且 $\lvert V' \rvert=k$，那么可以在多项式时间内验证它可以是一个完全子图：只需验证它们之间的边都在 $E$ 中。
+- 证明 $\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}$：需要找一个多项式时间的从 $3\mathrm{SAT}$ 到 $\mathrm{DCLIQUE}$ 的变换。对于一个 $k$ 个 clauses 的 $\mathrm{3SAT}$ 的 input，定义这样一个图：clause 内部没有连边，clause 之间的顶点都有连边，除了一个变量和它的 negation 不连边。于是一个 satisfiable 赋值可以映射到一个大小为 $k$ 的 clique，clique 也可以反过来对应到一个赋值。下图是一个 $3$ 个 clause 的情况，对应
+$$
+\phi = C_1 \wedge C_2 \wedge C_3
+$$
+$$
+C_1 = (x_1 \vee \neg x_2 \vee \neg x_3), \ C_2 = (\neg x_1 \vee x_2 \vee x_3), \ C_3 = (x_1 \vee x_2 \vee x_3)
+$$
+![[Algorithm - 算法.png|314]]
+### DVC 问题
+
+顶点覆盖（vertex cover）：一个顶点集，使得图中的每条边都关联了至少一个集合中的顶点。
+VC 问题：找到一个图的最小的顶点覆盖。
+DVC 问题：顶点覆盖问题的判定性版本，即判定是否存在一个大小为 $k$ 的顶点覆盖。
+**定理：** $\mathrm{DVC}\in NPC$。
+- 证明 $\mathrm{DVC}\in NP$：证书 certificate 就是一个大小为 $k$ 的顶点集 $C$，暴力检查这是否是一个顶点覆盖是多项式时间 $O(ke)$ 的。
+- 证明 $\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}$：对于 $\mathrm{DCLIQUE}$ 的输入 $G=(V,E)$，考虑它的补图（complement graph）$\overline{G}=(V,\overline{E})$ ，那么一个 $G$ 中大小为 $k$ 的 clique $C$ 就等价于一个 $\overline{G}$ 中大小为 $\lvert V \rvert-k$ 的顶点覆盖 $V\setminus C$。（另外，也等价于 $\overline{G}$ 中的大小为 $k$ 的独立集）。
+![[Algorithm - 算法-4.png|541]]
+VC 问题的一个近似算法：不断拿出两端顶点**都还没有被选**的边，把它的两端顶点选进顶点覆盖中。
+
+```pseudo
+\begin{algorithm}
+\caption{Approx-Vertex-Cover($G=(V, E)$)}
+\begin{algorithmic}
+  \Procedure{Approx-Vertex-Cover}{$G=(V, E)$}
+    \State $C =$ empty-set;
+    \State $E' = E$;
+    \While{$E'$ is not empty}
+      \State let $(u, v)$ be any edge in $E'$ \Comment{$(*)$};
+      \State add $u$ and $v$ to $C$;
+      \State remove from $E'$ all edges incident to $u$ or $v$;
+    \EndWhile
+    \Return $C$;
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+```
+
+**定理：** 这个算法是一个 2-approximation 算法，即
+$$
+\frac{\lvert C \rvert}{\lvert C^{*} \rvert} \leq2
+$$
+证明：
+- 观察到这个算法会选择到的边集是一个极大匹配 $M$，也就是说，$M$ 中没有两条边关联同一个顶点。所以一个点最多只能覆盖 $M$ 中的一条边。
+- 最优的顶点覆盖必须覆盖 $M$ 中的每条边，所以 $\lvert C^{*} \rvert \geq \lvert M \rvert$。而这个算法会返回一个大小为 $2\lvert M \rvert$ 的顶点集。因此 $\lvert C \rvert\leq2\lvert C^{*} \rvert$。

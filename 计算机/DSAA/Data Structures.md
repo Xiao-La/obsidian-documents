@@ -339,7 +339,7 @@ Induction step:  更大的树由根节点，左子树，右子树（可能为空
 \end{algorithmic}
 \end{algorithm}
 ```
-这个 操作并不更新 $v$ 的左右孩子，需要手动更新。然后就可以实现删除：
+这个操作并不更新 $v$ 的左右孩子，需要手动更新。然后就可以实现删除：
 ```pseudo
 \begin{algorithm}
 \begin{algorithmic}

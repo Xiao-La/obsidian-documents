@@ -21,10 +21,8 @@
 
 **进动（Precession）** 是指自转刚体受外力作用时自转轴绕某一中心旋转的现象。
 ![[Precesssion-1.png]]
-```image-layout-a
 ![[Precession-2.png]]
 ![[Precession-3.png]]
-```
 
 过程中，进动角速度 $\Omega=\frac{\mathrm{d}\phi}{\mathrm{d}t}=\frac{\frac{\mathrm{d}L}{L}}{\mathrm{d}t}=\frac{\tau}{L}= \frac{Mgr}{I\omega}$。
 进动角速度的方向和 $\omega$ 的方向有关。

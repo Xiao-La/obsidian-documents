@@ -44,10 +44,10 @@ A* search expands node with lowest value of $h(n)+g(n)$.
 
 $g(n)=\text{cost to reach node}$
 
-- $h(n)$ is **admissive（可采纳）** if $0\leq h(n)\leq h^*(n)$ ($h^*(n)$ is the real cost to goal).
+- $h(n)$ is **admissible（可采纳）** if $0\leq h(n)\leq h^*(n)$ ($h^*(n)$ is the real cost to goal).
 - $h(n)$ is **consistent（一致的）** if $h(n)\leq h(n')+\text{cost}(n\to n')$.
 
->  A* search is optimal（最优） if $h(n)$ is admissive and consistent.
+>  A* search is optimal（最优） if $h(n)$ is admissible and consistent.
 ### Minimax & Alpha-Beta Pruning（极大极小与 α-β 剪枝）
 
 Concepts: Adversarial Search（对抗搜索）

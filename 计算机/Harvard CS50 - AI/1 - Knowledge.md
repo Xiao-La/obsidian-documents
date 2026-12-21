@@ -16,7 +16,7 @@
 | true  | false | false    |
 | true  | true  | true     |
 
-5. Biconditional（双条件/当且仅当） ($\leftrightarrow$)
+6. Biconditional（双条件/当且仅当） ($\leftrightarrow$)
 
 | $P$   | $Q$   | $P\leftrightarrow Q$ |
 | ----- | ----- | -------------------- |
@@ -29,7 +29,7 @@
 
 - **Sentence:** An assertion in a knowledge representation language.
 - **Model:** An assignment of a truth value to every proposition.
-- **Knowledge Base (KB):** A set of sentences know by an agent. 
+- **Knowledge Base (KB):** A set of sentences known by an agent.
 - **Entail（蕴含）：** $\alpha \vDash \beta$ means in **every model** where $\alpha$ is true, $\beta$ is true, too. 
 - **Clause（子句）：** A disjunction of literals, e.g. ($P\lor Q\lor R$)
 - **Conjunctive normal form (CNF)（合取范式）：** Logical sentence that is a conjunction of clauses, e.g. ($(A\lor B\lor C)\land (D\lor \neg E)\land (F\lor G)$)
@@ -128,6 +128,6 @@ To determine if KB entails $\alpha$, we check if $(\text{KB}\land \neg\alpha)$ i
 
 **Concepts:**
 - **Constant Symbol（常量符号）：** Objects.
-- **Predicate Symbol（谓词符号）：** Relations or functions that take an argument and return a true of false value.
+- **Predicate Symbol（谓词符号）：** Relations or functions that take an argument and return a true or false value.
 - **Universal Quantification（全称量化）：**  $\forall x, \dots$
 - **Existential Quantification（存在量化）：** $\exists x, \dots$

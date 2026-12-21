@@ -1,5 +1,6 @@
-
 以下讨论整数；标准除法的除数、同余的模数取正整数。
+
+## 整除与同余
 
 **整除（Divisibility）。** 若 $a\neq 0$ 且 $b=ak$，则称 $a$ 整除 $b$，记作 $a\mid b$。
 
@@ -46,54 +47,6 @@ $$
 $$
 ab\bmod m = ((a\bmod m)(b\bmod m))\bmod m
 $$
-## 群（Group）
-
-**群（Group）**：一个集合 $G$，有 **一个** 二元运算 $*$，符合以下四个条件：
-- **封闭性（Closure）：** $a,b\in G\to a*b=c \in G$
-- **结合律（Associativity）：** $(a*b)*c=a*(b*c)$
-- **单位元（Identity Element）：** 存在唯一的元素 $1_{e}$，使得对任意 $a\in G$，有 $a*1_{e}=a$
-- **逆元（Inverse）：** 对任意 $a\in G$，都存在一个元素 $a^{-1}$，使得 $a*a^{-1}=1_{e}$
-记作 $(G,*)$。
-
-例如，这些都是群：
-- $(\mathbb{Z},+),(\mathbb{Q},+), (\mathbb{R},+),(\mathbb{M}_{n\times n},+),(\mathbb{Q}^{*},\times),(\mathbb{R}^{*},\times)$
-- General Linear Group：所有可逆 $n$ 阶矩阵的集合，在矩阵乘法上是群。
-
-**阿贝尔群（Abelian Group）：** 若 $*$ 运算满足可交换性。
-
-### 置换群（Permutation Group）
-
-令 $s_{n}= \langle 1,2, \dots,n \rangle$，记 $P_{n}$ 为 $s_{n}$ 的所有排列组成的集合。
-对 $\pi,\rho \in P_{n}$，定义一种运算 $\pi \circ \rho$，就是用 $\pi$ 来重排 $\rho$。
-那么，$(P_{n},\circ)$ 是一个群，我们称为置换群（Permutation Group）。
-置换群不是阿贝尔群。
-
-置换群与置换矩阵**一一对应**。所以这里的运算 $\circ$ 可以看成对应的置换矩阵的 **矩阵乘法**。
-
-## 环（Ring）
-
-若 $(R,+)$ 是一个阿贝尔群，那么我们再定义一个运算 $\times$，使得：
-- **封闭性（Closure）：** $R$ 对 $\times$ 封闭。
-- **结合律（Associativity）：** $(a\times b)\times c=a\times(b\times c)$
-- **分配律（Distributivity）：** $a\times(b+c)=a\times b+a\times c$，且 $(a+b)\times c=a\times c+b\times c$
-那么我们说 $(R,+,\times)$ 是一个环（Ring）。
-
-**交换环（Commutative Ring）：** 若 $\times$ 运算满足可交换性。
-
-**整环（Integral Domain）：** 若一个**交换环**符合两个性质：
-- **乘法单位元（Identity Element）：** $a\times1=1\times a=a$
-- **非零积（Nonzero Product）：** 若 $a\times b=0$，那么 $a$ 或 $b$ 必有一个是 $0$。
-
-例如 $(\mathbb{Z},+,\times)$ 就是整环。$(\mathbb{Z}_{m},+,\times)$ 是交换环；$m$ 为素数时是整环，为合数时不是整环。
-
-## 域（Field）
-
-若一个**整环**的乘法还满足任意非零元素**存在逆元**，那么说它是一个 **域（Field）**。
-
-$(\mathbb{Q},+,\times),(\mathbb{R},+,\times)$ 是域，而且叫 **无限域（Infinite field）**。
-$(\mathbb{Z}_{p},+_{p},\times _{p})$ 叫做素数域（Prime field）。
-**有限域（Finite Field）** 的元素个数是素数幂 $p^{m}$，通常记作 $\mathbb{F}_{p^{m}}$。
-
 ## 整数的表示
 
 常用这些进制：Decimal (base 10), Binary (base 2), Octal (base 8), Hexadecimal (base 16)。
@@ -107,7 +60,12 @@ n=(a_{k}a_{k-1}\dots a_{0})_{b}
 $$
 - 从其他进制转 $10$ 进制，只需根据定义计算即可。
 - 在 $2,8,16$ 进制内互转，只需要 grouping：
-![[Number Theory - 数论-1.png]]
+$$
+\begin{aligned}
+&(101011111)_{2}=(\underline{101}\,\overline{011}\,\underline{111})_{2}=(537)_{8} \\
+&(7016)_{8}=(\underline{111}\,\overline{000}\,\underline{001}\,\overline{110})_{2}=(\underline{1110}\,\overline{0000}\,\underline{1110})_{2}=(E0E)_{16}
+\end{aligned}
+$$
 由于：
 $$
 \begin{aligned}
@@ -384,7 +342,7 @@ $$
 - 陈景润（1973, 1+2）：充分大的偶数可以写成（1 个素数）+（1 个素数或 2 个素数的积）。用筛法（Sieve Method）做的最好的成果。
 
 **孪生素数猜想（Twin-prime Conjecture）：** 有无穷多组孪生素数（在无穷远处也有孪生素数）。
-- 张益唐：无穷远处素数之间的距离是有界的。
+- 张益唐：有无穷多对相邻素数的距离小于某个常数（7000 万）。
 
 ## 线性同余式
 
@@ -407,7 +365,7 @@ $$
 进一步，若 $a,m$ 互素，那么这个存在的逆，模 $m$ 是**唯一的**。
 **证明：**
 - 由裴蜀定理：
-$$\gcd(a,m)=1=sa+tm\implies sa=1-tm=1\pmod{m}\implies \overline{a}=s$$
+$$\gcd(a,m)=1=sa+tm\implies sa=1-tm\equiv1\pmod{m}\implies \overline{a}=s$$
 - 唯一性：假设不唯一，也就是说存在 $a_{1}\not\equiv a_{2}\pmod{m}$ 使得 $a_{1}a\equiv a_{2}a\equiv 1\pmod{m}$。那么有 $m\mid(a_{1}-a_{2})a\implies m\mid a_{1}-a_{2}$。那么就有 $a_{1}\equiv a_{2}\pmod{m}$，矛盾。
 
 当模逆存在时（$\gcd(a,m)=1$），求解线性同余式，只需要找到 $\overline{a}=s$，其中 $1=sa+tm$。
@@ -453,10 +411,10 @@ $$
 
 若模数不互素：拆。例如方程组 $x\equiv8\pmod{15}, x\equiv2\pmod{21}$，模数不互素，那么可以拆：
 - 把 $x\equiv8 \pmod{15}$ 写成 $x=15k+8$，那么可以拆 $x\equiv2 \pmod{3}$，$x\equiv3\pmod{5}$ 两个方程。
-- 另一个方程也类似，
+- 另一个方程也类似。
 ## 费马小定理
 
-**费马小定理（Fermat’s little theorem）**：若 $p\not\mid x$，有
+**费马小定理（Fermat’s little theorem）**：若 $p$ 是素数且 $p\not\mid x$，有
 $$
 x^{p-1}\equiv1 \pmod{p}
 $$
@@ -514,146 +472,3 @@ $$
 
   $x^{\phi(n)}\equiv1\bmod n$ if $\gcd(x,n)=1$
   $x^{p-1}\equiv1\bmod p$ if $x\not\equiv0\bmod p$
-
-
-## 应用
-
-### 伪随机数生成器
-
-**线性同余法（Linear Congruential Method）。** 四个参数：
-- 模数 $m$
-- 乘数 $a$
-- 增量 $c$
-- 种子 $x_{0}$
-那么可以得到伪随机数序列 $x_{1},x_{2},\dots,x_{n},\dots$，这里 $0\leq x_{i}<m$：
-$$
-x_{n+1}=(ax_{n}+c)\pmod{m}
-$$
-这种方法很容易被攻击，不能用于安全性依赖于随机性的情景。
-
-### 哈希函数
-
-把任意长度的数据映射到固定长度。
-例如简单地使用哈希函数 $h(x)=x\bmod n$，把 $x$ 存到位置 $h(x)$ 就是一种数据结构：哈希表。遇到哈希冲突，可以向后移一位存，或者在那个位置开一个链表。
-**Bloom Filter：** 一种概率性的数据结构，查询在常数时间，且让“假阳性”的概率尽可能低。
-
-## 数论在密码学中的应用
-
-Cryptography（密码学）=kryptos（秘密）+graphos（写）
-这个词来自 Edgar Allan Poe。
-
-### 对称密码学
-
-直到 1970s。
-对称：加密和解密的钥匙是相同的。因此，要提前协商一个私钥（Private Key）$k$。
-例如凯撒密码：
-- 加密： $i\to(i+k)\bmod26$
-- 解密：$j\to (j-k) \bmod26$
-- 问题在于，密钥只有 $26$ 种。
-- 更进一步，有更一般的置换密码（Substitution Cipher）：把原字母表对应到另一个顺序的字母表，这样就有 $26!$ 种密钥了。
-- 但是，仍然可以通过统计字母（的组合）出现的频率来破解密钥。
-
-Kerckhoffs's Principle：即使算法已知了，只要密钥未知，系统也应该安全。
-### 非对称密码学
-
-概念：1976 W.Diffie, M.Hellman, ***New directions in cryptography***: **"We stand today on the brink of a revolution in cryptography."**
-实现：R.**R**ivest, A.**S**hamir, L.**A**dleman,  ***A method for obtaining digital signatures and public-key cryptosystems***
-![[Number Theory - 数论-11.png]]
-在公钥密码学中，不再需要提前协商密钥了。不过由于效率比较慢，通常可以通过 **公钥密码学** 来传递 **对称密码学** 的 **密钥**，然后后续使用对称加密。
-另一方面，可以存在 **数字签名** 了。私钥可以用来证明身份，所有人都能用公钥来核验。
-
-**RSA 算法。** （Plain RSA）选择两个不同的大质数 $p,q$，令 $n=pq$，那么 $\phi(n)=(p-1)(q-1)$。加密（Encryption）和解密（Decryption）的密钥 $e,d$ 需要满足：
-$$
-\gcd(e,\phi(n))=1
-$$
-$$
-ed\equiv 1 \pmod{\phi(n)}
-$$
-那么加密：
-$$
-C=M^{e} \bmod n
-$$
-解密：
-$$
-M=C^{d} \bmod n
-$$
-这里公钥就是 $(e,n)$，私钥就是 $d$。
-
-正确性证明：只需要证明
-$$
-\forall x\in \mathbb{Z}_{n},x^{ed}\equiv x\pmod{n}
-$$
-- Case 1: $\gcd(x,n)=1$。那么由欧拉定理，$x^{\phi(n)}\equiv1 \pmod{n}$。于是
-$$
-x^{ed}\equiv x^{k\phi(n)+1}\equiv(x^{\phi(n)})^{k}\cdot x\equiv x \pmod{n}
-$$
-- 这也可以通过费马小定理+中国剩余定理证明。
-- Case 2: $\gcd(x,n)=p$。那么 $x=tp,\gcd(t,q)=1$。 只需证明
-$$
-x^{ed}-x=x(x^{ed-1}-1)\equiv0 \pmod{n}
-$$
-- 这里 $x$ 有因子 $p$，$x^{ed-1}-1=x^{k(p-1)(q-1)}-1$ 有因子 $q$（由费马小定理），于是成立。
-- Case 3: $\gcd(x,n)=q$。这与 Case 2 相同。
-- Case 4: $\gcd(x,n)=n$，那么 $x=0$，显然成立。
-
-安全性：给定了 $e$ 和 $n$，算出 $\phi(n)$ 和分解 $n$ 一样都很难，进而算出 $d$ 也是很难的。实际使用上，RSA 的密钥大概是 1024 到 2048 位。
-
-应用：SSL/TLS 协议；数字签名。
-数字签名：最朴素的方法就是
-$$
-S=M^{d}\bmod n
-$$
-验证签名：
-$$
-M=S^{e} \bmod n
-$$
-但是这不安全，因为可以从已有的签名 $(M_{1},S_{1}),(M_{2},S_{2})$中构造新的签名 $(M_{1}M_{2},S_{1}S_{2})$。
-实际上需要一整套安全的标准。
-
-### 离散对数问题
-
-整数 $y$ 以 $b$ 为底的 **离散对数（Discrete Logarithm）$x$**，为满足下式：
-$$
-b^{x}\equiv y\pmod n
-$$
-给定 $b,y,n$，计算 $x$ 就是离散对数问题，这是很困难的。
-
-**El Gamal 加密。**
-- 私钥：$x$。这里 $1<x<p-2$。
-- 公钥：$p,g,y$。这里 $p$ 是一个素数，$g$ 是 $\mathbb{Z}_{p}$ 的一个生成元，且 $y=g ^{x}\bmod p$。
-- 加密：要加密 $M$。选一个随机数 $k\in \mathbb{Z}_{p-1}$，令
-$$
-a=g ^{k} \bmod p, b=My ^{k} \bmod p
-$$
-- 那么密文就是 $(a,b)$。
-- 解密： $M=b(a^{x})^{-1}\bmod p$。
-
-用于数字签名：选取随机数 $k$，满足 $\gcd(k,p-1)=1$。
-$$
-a=g ^{k} \bmod p, b= k ^{-1} (M-xa)\bmod (p-1)
-$$
-验证：
-$$
-y ^{a} a^{b} \equiv g ^{M} \pmod{p}
-$$
-
-**Diffie-Hellman Key Exchange Protocol**
-这里 $\alpha$ 是 $\mathbb{Z}_{p}$ 的一个生成元，$X_{A},X_{B}$ 保密作为私钥，于是就在只交换 $Y_{A},Y_{B}$ 的情况下得到了相同的密钥 $k$。
-
-| User A | User B |
-| --- | --- |
-| Generate random $X_A<p$ | Generate random $X_B<p$ |
-| Calculate $Y_A=\alpha^{X_A}\bmod p$ | Calculate $Y_B=\alpha^{X_B}\bmod p$ |
-| $Y_A\rightarrow$ | $\leftarrow Y_B$ |
-| Calculate $k=(Y_B)^{X_A}\bmod p$ | Calculate $k=(Y_A)^{X_B}\bmod p$ |
-
-量子计算对于大整数分解问题与离散对数问题有较快的解决，因此挑战了公钥密码学。后量子时代的公钥密码学需要解决密钥封装（KEM），数字签名；需要找其他的困难问题。技术路线有：
-- Lattice, Code, Isogeny, Multivariable, Hash
-密码学除了加密解密之外：
-- 数字签名
-- 零知识证明
-- 保护隐私的数据查询
-- 网上（无需信任中心化服务器与彼此）的打牌
-- 电子投票（E-Voting）
-- 电子拍卖
-- 全同态加密（加密 $E(m)$，且要可以用来算 $E(f(m))$）

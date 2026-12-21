@@ -34,7 +34,7 @@ $$
 三粒子系统：$U=-\frac{Gm_{1}m_{2}}{r_{12}}-\frac{Gm_{1}m_{3}}{r_{13}}-\frac{Gm_{2}m_{3}}{r_{23}}$。
 逃逸速度 （Escape Speed）指脱离引力场需要的速度：
 $$
-E=K+U=\frac{1}{2}mv^2 - \frac{Gm_{1}m_{2}}{r}=0 \implies v=\sqrt{ \frac{2GM}{r} }
+E=K+U=\frac{1}{2}mv^2 - \frac{GMm}{r}=0 \implies v=\sqrt{ \frac{2GM}{r} }
 $$
 
 ### 开普勒三大定律
@@ -43,4 +43,14 @@ $$
 1. 轨道定律：所有行星走椭圆轨道 $r=\frac{p}{1+e\cos\theta}$。
 2. 面积定律：太阳和行星连线扫过的面积随时间均匀变化：$$ \frac{\mathrm{d}A}{\mathrm{d}t}=\frac{1}{2}r^2 \frac{\mathrm{d}\theta}{\mathrm{d}t}=\frac{1}{2}\omega r^2=\frac{L}{2m}=\text{constant} $$
 3. 周期定律：行星运动满足 $\frac{T^2}{a^3}=\text{constant}\left( = \frac{4\pi^2}{GM} \right)$，其中 $a$ 是椭圆半长轴长度，$T$ 为行星运动的周期。
-![[Gravitation-2.png]]
+![[Gravitation-2-orbits.png|500]]
+
+| Variable | Circular orbits | Elliptical orbits |
+| --- | --- | --- |
+| $r$ | constant | change |
+| $v$ | constant | change |
+| $T$ | constant $T=\sqrt{ \frac{4\pi^2r^3}{GM} }$ | constant $T=\sqrt{ \frac{4\pi^2a^3}{GM} }$ |
+| $K$ | constant $K=\frac{1}{2}mv^2=\frac{GMm}{2r}$ | change $K=\frac{1}{2}mv^2=-\frac{GMm}{2a}-\left( -\frac{GMm}{r} \right)$ |
+| $U$ | constant $U=-\frac{GMm}{r}$ | change $U=-\frac{GMm}{r}$ |
+| $E$ | constant $E=-\frac{GMm}{2r}$ | constant $E=-\frac{GMm}{2a}$ |
+| $L$ | constant to point $M$，$\frac{\mathrm{d}A}{\mathrm{d}t}=\frac{L}{2m}=\text{constant}$ | constant to point $M$，$\frac{\mathrm{d}A}{\mathrm{d}t}=\frac{L}{2m}=\text{constant}$ |

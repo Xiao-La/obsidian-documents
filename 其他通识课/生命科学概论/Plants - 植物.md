@@ -14,7 +14,7 @@ Lichen 地衣
 - Fungus 真菌
 
 电信号和钙信号对外界刺激快速作出反应
-（电信号出发钙信号，钙信号反馈电信号）
+（电信号触发钙信号，钙信号反馈电信号）
 
  植物的定义
  -  common ancestry 共同祖先 （Land Plants <- Green Algae 绿藻）
@@ -44,7 +44,7 @@ Gametophyte 配子体
 **种子植物的世代交替（重点）**
 Alternation between generations
 - 配子体世代（n，单倍体 Haploid）Gametophyte Generation（减数分裂产生孢子到配子形成）
-- 孢子体时代（2n，二倍体 Diploid）Sporophyte Generation（受精形成合子到再次发生减数分裂） 
+- 孢子体世代（2n，二倍体 Diploid）Sporophyte Generation（受精形成合子到再次发生减数分裂）
 
 
 三种主要的植物产物：

@@ -88,7 +88,7 @@ $$
 - 设 $A_{i}$ 为：编号为 $i$ 的人到了它应该在的位置。
 - 那么容斥原理： $P(A)=P(A_{1}\cup A_{2}\cup\dots\cup A_{n})=\sum P(A_{i})-\sum P(A_{i}\cap A_{j})+\sum P(A_{i}\cap A_{j}\cap A_{k})\dots$
 - 其中 $P(A_{i})= \frac{(n-1)!}{n!}, P(A_{i}\cap A_{j})= \frac{(n-2)!}{n!}$，以此类推。
-- 最终可以算出 $P(A)=1-\frac{1}{2!}+\frac{1}{3!}+\dots+(-1)^{n-1} \frac{1}{n!}$。
+- 最终可以算出 $P(A)=1-\frac{1}{2!}+\frac{1}{3!}-\dots+(-1)^{n-1} \frac{1}{n!}$。
 - 当 $n\to \infty$，$P(A)\to 1-\frac{1}{e}$。
 - 错位排列的概率 $P(\overline{A})\to \frac{1}{e}$。
 - 错排数 $D_{n}=n!P(\overline{A})$。

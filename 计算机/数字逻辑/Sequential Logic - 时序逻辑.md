@@ -47,7 +47,14 @@ Set / Reset Latch 可以存 1 bit 的信号。
 
 进行分析可知，它的 function table 就是：
 
-![[Sequential Logic - 时序逻辑-5.png|475]]
+| $S$ | $R$ | $Q$ | $Q'$ |  |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 1 | forbidden |
+| 0 | 1 | 1 | 0 | set state |
+| 1 | 0 | 0 | 1 | reset state |
+| 1 | 1 | last $Q$ | last $Q'$ | no change |
+
+![[Sequential Logic - 时序逻辑-5-symbol.png|310]]
 
 这也就是把 SR Latch 的输入信号改成低电平有效。
 
@@ -273,7 +280,28 @@ $$
 
 若有些状态在 state table 中对应的 next state 和 output 都一模一样，那么可以只保留其中一个，把表中用到 **去掉的状态** 的地方直接换成保留的那个就行。输出会是等效的，例如：
 
-![[Sequential Logic - 时序逻辑-32.png]]
+1st turn：$e$ 和 $g$ 的次态、输出都一样（$e==g$），去掉 $g$，把 $f$ 的次态中的 $g$ 换成 $e$：
+
+| Present State | Next State $x=0$ | Next State $x=1$ | Output $x=0$ | Output $x=1$ |
+| --- | --- | --- | --- | --- |
+| $a$ | $a$ | $b$ | 0 | 0 |
+| $b$ | $c$ | $d$ | 0 | 0 |
+| $c$ | $a$ | $d$ | 0 | 0 |
+| $d$ | $e$ | $f$ | 0 | 1 |
+| $\boldsymbol{e}$ | $a$ | $f$ | 0 | 1 |
+| $f$ | $\cancel{g}\ e$ | $f$ | 0 | 1 |
+| $\cancel{g}$ | $\cancel{a}$ | $\cancel{f}$ | $\cancel{0}$ | $\cancel{1}$ |
+
+2nd turn：此时 $d$ 和 $f$ 一样（$d==f$），去掉 $f$，把其他地方的 $f$ 换成 $d$：
+
+| Present State | Next State $x=0$ | Next State $x=1$ | Output $x=0$ | Output $x=1$ |
+| --- | --- | --- | --- | --- |
+| $a$ | $a$ | $b$ | 0 | 0 |
+| $b$ | $c$ | $d$ | 0 | 0 |
+| $c$ | $a$ | $d$ | 0 | 0 |
+| $\boldsymbol{d}$ | $e$ | $\cancel{f}\ d$ | 0 | 1 |
+| $e$ | $a$ | $\cancel{f}\ d$ | 0 | 1 |
+| $\cancel{f}$ | $\cancel{e}$ | $\cancel{f}$ | $\cancel{0}$ | $\cancel{1}$ |
 
 ### 赋值（Assignment）
 
@@ -303,7 +331,48 @@ $$
 ### 激励表（Excitation Table）
 
 把 Characteristic Table 反过来，也就是去列出每个输出对应的输入。
-![[Sequential Logic - 时序逻辑-34.png]]
+
+**D FF：** $Q(t+1)=D(t)$
+
+| $D$ | $Q(t+1)$ | Operation |
+| --- | --- | --- |
+| 0 | 0 | Reset |
+| 1 | 1 | Set |
+
+| $Q(t+1)$ | $D$ | Operation |
+| --- | --- | --- |
+| 0 | 0 | Reset |
+| 1 | 1 | Set |
+
+**JK FF：** $Q(t+1)=J(t)Q'(t)+K'(t)Q(t)$
+
+| $J$ | $K$ | $Q(t+1)$ | Operation |
+| --- | --- | --- | --- |
+| 0 | 0 | $Q(t)$ | No change |
+| 0 | 1 | 0 | Reset |
+| 1 | 0 | 1 | Set |
+| 1 | 1 | $Q'(t)$ | Complement |
+
+| $Q(t)$ | $Q(t+1)$ | $J$ | $K$ | Operation |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | X | No change |
+| 0 | 1 | 1 | X | Set |
+| 1 | 0 | X | 1 | Reset |
+| 1 | 1 | X | 0 | No change |
+
+**T FF：** $Q(t+1)=T(t)\oplus Q(t)$
+
+| $T$ | $Q(t+1)$ | Operation |
+| --- | --- | --- |
+| 0 | $Q(t)$ | No change |
+| 1 | $Q'(t)$ | Complement |
+
+| $Q(t)$ | $Q(t+1)$ | $T$ | Operation |
+| --- | --- | --- | --- |
+| 0 | 0 | 0 | No change |
+| 0 | 1 | 1 | Complement |
+| 1 | 0 | 1 | Complement |
+| 1 | 1 | 0 | No change |
 
 ## 设计时序电路
 

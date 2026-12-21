@@ -5,7 +5,7 @@
 **Requirements** for a program (程序需求)：自然语言的描述。
 **Specification** for a program (程序规范)：形式化的描述。
 - Precondition（前置条件）：程序运行前的状态。
-- Postcondtion （后置条件）：程序运行后的状态。
+- Postcondition （后置条件）：程序运行后的状态。
 
 这些 Specification 是在 FOL 下，用 Hoare Triples（霍尔三元组）描述的。
 Hoare Triple 形如：
@@ -58,7 +58,7 @@ $$
 - Assignment： $$
 \dfrac{}{(\!\lvert   Q[E/x] \rvert \!) \; x=E \; (\!\lvert  Q(x) \rvert \!)}
 $$
-也就是，若要再执行赋值 `x=E` 后 $Q(x)$ 成立，则原来把 $Q$ 中的 $x$ 替换为 $E$ 一定成立。
+也就是，若要在执行赋值 `x=E` 后 $Q(x)$ 成立，则原来把 $Q$ 中的 $x$ 替换为 $E$ 一定成立。
 例如，在图中 $\phi$ 应该是 $x+1>0\land y>0$。
 $$
 (\!\lvert \phi\rvert\!)\ x=x+1\ (\!\lvert x>0\land y>0\rvert\!)

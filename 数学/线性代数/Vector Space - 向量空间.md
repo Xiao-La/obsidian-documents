@@ -35,7 +35,7 @@
 >  推论：若 $A\boldsymbol{x}=\boldsymbol{b}$ 有特解 $\boldsymbol{x}_{0}$，则所有的解可以写成 $\boldsymbol{x}=\boldsymbol{x}_{0}+\boldsymbol{x}_{n}$，其中 $\boldsymbol{x}_{n} \in N(A)$。
 
 - **行空间（Row Space）**：$C(A^{\top}) \subseteq \mathbb{R}^n$
-- **左零空间（Left Nullspace）：** ****$N(A^{\top})\subseteq \mathbb{R}^m$
+- **左零空间（Left Nullspace）：** $N(A^{\top})\subseteq \mathbb{R}^m$
 
 
 ### 向量张成的空间

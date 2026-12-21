@@ -3,7 +3,7 @@ Culture: “patterns of learned behaviour and ideas that humans acquire as membe
 - Culture knowledge
 - Tool : survival; overcome biological and individual limitations; information
 - Culture is Symbolic
-- Linguistic anthropolog
+- Linguistic anthropology
 
 Verbal communication
 - Verbal language

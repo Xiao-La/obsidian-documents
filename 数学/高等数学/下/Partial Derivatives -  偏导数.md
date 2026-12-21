@@ -118,7 +118,7 @@ $$
 D_{\mathbf{u}}f=\nabla f\cdot \mathbf{u}=\left\lvert \nabla f \right\rvert  \cos\theta
 $$
 当 $\nabla f\neq\mathbf{0}$ 时，$\theta=0$ 时 $f$ 增长最快，$\theta=\pi$ 时 $f$ 衰减最快，$\theta=\frac{\pi}{2}$ 时方向导数为零（一阶变化为零）。
-向量 $\nabla f$ 与曲线 $z=f(x,y)$ 的等值线（Level Curve）成法向（Normal）（与方向向量垂直）。当该点 $\nabla f\ne0$ 时，可以写出等值线的切线：
+向量 $\nabla f$ 与曲面 $z=f(x,y)$ 的等值线（Level Curve）成法向（Normal）（与方向向量垂直）。当该点 $\nabla f\ne0$ 时，可以写出等值线的切线：
 $$
 f_{x}(x-x_{0})+f_{y}(y-y_{0})=0
 $$

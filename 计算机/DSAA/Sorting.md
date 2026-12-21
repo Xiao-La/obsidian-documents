@@ -108,7 +108,25 @@ $$
 \end{algorithmic}
 \end{algorithm}
 ```
-![[Sorting-5.png|438]]
+```pseudo
+\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Partition}{$A, p, r$}
+    \State $x = A[r]$
+    \State $i = p - 1$
+    \For{$j = p$ \To $r - 1$}
+      \If{$A[j] \le x$}
+        \State $i = i + 1$
+        \State exchange $A[i]$ with $A[j]$
+      \EndIf
+    \EndFor
+    \State exchange $A[i + 1]$ with $A[r]$
+    \Return $i + 1$
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+```
+![[Sorting-5-diagram.png|438]]
 
 Partition 的正确性可以用 loop invariant 证明。在每次迭代开始时：
 - $A[k]\leq x$ 对于 $p\leq k\leq i$。
@@ -183,7 +201,7 @@ $$
 $$
 \mathrm{E}(X)=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}\mathrm{E}(X_{ij})=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}P(X_{ij}=1)
 $$
-- 那么我们要考虑 $X_{ij}=1$ 的概率，也就是 $z_{i}$ 与 $z_{j}$ 发生了一次比较的概率。观察到，比较发生且只发生在这种情况：在 $z_{i},z_{i+1},\dots,z_{j-1},z_{j}$ 这些元素之间， $z_{i}$ 或 $z_{j}$ 被首先选为了 pivot，在其他元素还没被选到之前（否则，若这些元素中的其他元素先被选为了 pivot，数组就会从这个元素分成两半，两边的元素不可能再发生比较）。那么发生的概率就是：
+- 那么我们要考虑 $X_{ij}=1$ 的概率，也就是 $z_{i}$ 与 $z_{j}$ 发生了一次比较的概率。观察到，比较发生且只发生在这种情况：在 $z_{i},z_{i+1},\dots,z_{j-1},z_{j}$ 这些元素之间， $z_{i}$ 或 $z_{j}$ 被首先选为了 pivot，在其他元素还没被选到之前（否则，若这些元素中的其他元素先被选为了 pivot，数组就会从这个元素分成两半，两边的元素不可能再发生比较）。那么发生的概率就是：
 $$
 P(X_{ij}=1)= \frac{2}{j-i+1}
 $$

@@ -15,7 +15,7 @@ $$
 两个子空间 $V,W$ 彼此正交定义为 $\forall \boldsymbol{v}\in V, \boldsymbol{w}\in W$，有 $\boldsymbol{v}^{\top}\boldsymbol{w}=0$。记作 $V \perp W$。
 
 $C(A)\perp N(A^{\top})$
-- 证明：$\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}$；$\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0$。从而 $\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0$。从而 $\boldsymbol{y}^{\top}\perp \boldsymbol{b}$。
+- 证明：$\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}$；$\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0$。从而 $\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0$。从而 $\boldsymbol{y}\perp \boldsymbol{b}$。
 
 $C(A^{\top})\perp N(A)$
 - 证明：$\boldsymbol{x}\in N(A)\implies A\boldsymbol{x}=0\implies \boldsymbol{x}^{\top}A^{\top}=0$，故 $\boldsymbol{x}\perp A^{\top}$。
@@ -164,7 +164,7 @@ $$
 $$
 (Q^{\top})^{\top}Q^{\top}=(QQ^{\top})^{\top}=I
 $$
-- 【*注意这里的 $Q$ 代表不一定为方阵，但列正交的情况* 】若要求 $Q\boldsymbol{x}=\boldsymbol{b}$ 的最小平方解，则 $\hat{\boldsymbol{x}}=(Q^{\top}Q)Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}$，则投影 $\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}$，也就是说，投影到 $C(Q)$ 相当于投影到 $Q$ 的列向量上再相加。
+- 【*注意这里的 $Q$ 代表不一定为方阵，但列正交的情况* 】若要求 $Q\boldsymbol{x}=\boldsymbol{b}$ 的最小平方解，则 $\hat{\boldsymbol{x}}=(Q^{\top}Q)^{-1}Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}$，则投影 $\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}$，也就是说，投影到 $C(Q)$ 相当于投影到 $Q$ 的列向量上再相加。
 - 投影到 $C(Q)$ 上的投影矩阵为 $P=Q(Q^{\top}Q)^{-1}Q^{\top}=QQ^{\top}$。
 
 ## Householder 变换

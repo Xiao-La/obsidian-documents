@@ -3,11 +3,11 @@
   "obsidian-vimrc-support",
   "vim-im-select",
   "obsidian-git",
-  "obsidian-image-layouts",
   "obsidian-pandoc",
   "obsidian-paste-image-rename",
   "better-export-pdf",
   "obsidian-latex-suite",
   "pseudocode-suite",
-  "figure-suite"
+  "figure-suite",
+  "vision-paste"
 ]

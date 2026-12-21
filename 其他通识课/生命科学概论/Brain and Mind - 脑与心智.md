@@ -27,7 +27,7 @@
 - Action potential（动作电位） *全或无*
 ![[Brain and Mind - 脑与心智-1.png|622]]
 Sensory adaptation
-- Tonic 紧张型 - 持续持续
+- Tonic 紧张型 - 持续感受
 - Phasic 瞬变型 - 感受变化
 
 Circadian Rhythm（昼夜节律）

@@ -20,5 +20,14 @@
       "modifiers": [],
       "key": "Tab"
     }
+  ],
+  "vision-paste:paste-image-auto": [
+    {
+      "modifiers": [
+        "Ctrl",
+        "Alt"
+      ],
+      "key": "V"
+    }
   ]
 }

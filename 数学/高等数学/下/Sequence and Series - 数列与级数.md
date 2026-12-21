@@ -87,7 +87,7 @@ $$
 \int^{\infty}_{n+1} f(x)\,\mathrm{d}x\leq R_{n}\leq \int^{\infty}_{n} f(x)\,\mathrm{d}x
 $$
 
-**比较判别法（The Comparison Test）**：若级数 $\sum a_{n}, \sum b_{n}, \sum c_{n}$ 都的各项都非负，且有：
+**比较判别法（The Comparison Test）**：若级数 $\sum a_{n}, \sum b_{n}, \sum c_{n}$ 的各项都非负，且有：
 $$
 \exists N, s.t. a_{n}\leq b_{n}\leq c_{n} \forall n>N
 $$
@@ -121,7 +121,7 @@ $$
 -  $\lvert s_{n}-L\rvert \le u_{n+1}$。
 - $\text{sgn}(L-s_{n})=\text{sgn}(a_{n+1})=(-1)^{n}$（余项非零时）。
 
-**绝对收敛数列重排定理（The Rearrangement Theorem for Absolutely Convergent Series）：** 若 $\sum a_{n}$ 绝对收敛，且 $b_{n}$ 是 $a_{n}$ 的任意重排，则 $\sum a_{n}=\sum b_{n}$。
+**绝对收敛级数重排定理（The Rearrangement Theorem for Absolutely Convergent Series）：** 若 $\sum a_{n}$ 绝对收敛，且 $b_{n}$ 是 $a_{n}$ 的任意重排，则 $\sum a_{n}=\sum b_{n}$。
 >  若 $\sum a_{n}$ 条件收敛，则它重排之后极限与原来不一定相同。
 
 

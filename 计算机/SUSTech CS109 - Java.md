@@ -189,7 +189,7 @@ System.out.println("he".compareTo("hello")); // -3 (2 - 5)
 // 字符串的 compareTo 方法：找到第一个不同的字符，返回它们的 Unicode 编码差值。特别地， 如果一个字符串是另一个字符串的前缀，那么返回它们长度的差值。
 
 boolean r1 = "hello".startsWith("he"); // true
-boolean r2 = "hello".endsWith("lo"); // ture
+boolean r2 = "hello".endsWith("lo"); // true
 boolean r3 = "hello".startsWith("ell", 1); // true
 
 String s = "abcdcba";
@@ -331,7 +331,7 @@ Collections.reverse(list);
 
 子类不继承超类的 `private` 成员，但对象仍保留超类的私有状态。
 子类可以通过 `super` 关键字调用（invoke）超类的构造方法。
-没有标识符（no modifier）相当于 `package-private`。
+没有修饰符（no modifier）相当于 `package-private`。
 使用  `extends` 关键字继承。
 
 重写（Overriding）比如
