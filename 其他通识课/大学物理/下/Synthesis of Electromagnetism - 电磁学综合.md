@@ -1,3 +1,6 @@
+---
+ai: true
+---
 
 ### LC 振荡电路 （LC Oscillator）
 ![[Electromagnetism - 电磁学综合.png]]

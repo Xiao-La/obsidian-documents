@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b2e86e59446960b8",
+        "id": "caa40d9f9e6aac96",
         "type": "tabs",
         "children": [
           {
-            "id": "a6aed010d09921a2",
+            "id": "d6086a1a9461a23a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数学/离散数学/Algebraic Structures - 代数结构.md",
+                "file": "数学/概率与统计/Hypothesis Testing - 假设检验.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Algebraic Structures - 代数结构"
+              "title": "Hypothesis Testing - 假设检验"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 245.13932418823242
+    "width": 222.59484481811523,
+    "collapsed": true
   },
   "right": {
     "id": "f29a0e88d7772e16",
@@ -173,9 +174,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "pseudocode-suite:插入伪代码块": false,
+      "figure-suite:新建图形": false,
       "obsidian-git:Open Git source control": false,
-      "pseudocode-suite:Insert pseudocode block": false,
-      "figure-suite:New figure": false,
       "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
@@ -185,44 +186,44 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "a6aed010d09921a2",
+  "active": "d6086a1a9461a23a",
   "lastOpenFiles": [
+    "数学/概率与统计/Statistics Basic - 统计基础.md",
+    "数学/概率与统计/Hypothesis Testing - 假设检验.md",
+    "数学/离散数学/Graph Theorem - 图论.md",
+    "数学/数理逻辑导论/Propositional Logic - 命题逻辑.md",
+    "数学/离散数学/Logic and Proofs - 逻辑与证明.md",
+    "数学/离散数学/Set and Function - 集合与函数.md",
+    "计算机/数字逻辑/Boolean Algebra - 布尔代数.md",
+    "笔记依赖/图片/Pasted image 20261223162431.png",
+    "其他通识课/科学哲学/Lecture.md",
+    "计算机/数字逻辑/Number Systems - 数字系统.md",
+    "计算机/数字逻辑/Memory - 内存.md",
+    "笔记依赖/图片/Pasted image 20261222120948.png",
+    "其他通识课/旧石器艺术与符号/Week3.md",
+    "其他通识课/旧石器艺术与符号/Week6.md",
+    "数学/离散数学/Algebraic Structures - 代数结构.md",
     "笔记依赖/图片/Pasted image 20261221152406.png",
     "数学/离散数学/Algorithm - 算法.md",
     "笔记依赖/图片/Algorithm - 算法-4.png",
     "笔记依赖/图片/Algorithm - 算法.png",
     "笔记依赖/图片/figure-20261221-141258.svg",
     "数学/离散数学/Applications of Number Theory - 数论的应用.md",
-    "数学/离散数学/Algebraic Structures - 代数结构.md",
     "数学/离散数学/Number Theory - 数论.md",
-    "数学/离散数学/Graph Theorem - 图论.md",
-    "其他通识课/科学哲学/Lecture.md",
-    "数学/概率与统计/Hypothesis Testing - 假设检验.md",
     "笔记依赖/图片/Hypothesis Testing - 假设检验.png",
     "笔记依赖/图片/Pasted image 20261216211648.png",
-    "数学/概率与统计/Statistics Basic - 统计基础.md",
     "VP test.md",
     "笔记依赖/图片/Graph Algorithm-15.png",
     "笔记依赖/图片/Pasted image 20261215180101.png",
-    "笔记依赖/图片/Graph Algorithm-14.png",
-    "笔记依赖/图片/Pasted image 20261215170638.png",
-    "笔记依赖/图片/Graph Algorithm-13.png",
-    "计算机/数字逻辑/Boolean Algebra - 布尔代数.md",
-    "计算机/数字逻辑/Memory - 内存.md",
     "计算机/SUSTech CS109 - Java.md",
     "计算机/数字逻辑/Arithmetic Circuit - 算术电路.md",
-    "计算机/数字逻辑/Number Systems - 数字系统.md",
     "计算机/数字逻辑/Combinational Logic - 组合逻辑.md",
     "计算机/DSAA/Greedy Algorithms.md",
     "计算机/DSAA/Graph Algorithm.md",
     "数学/离散数学/Counting - 计数.md",
     "数学/离散数学/Recurrence - 递归.md",
     "数学/离散数学/Relation - 关系.md",
-    "数学/离散数学/Set and Function - 集合与函数.md",
-    "数学/离散数学/Logic and Proofs - 逻辑与证明.md",
     "计算机/数字逻辑/Standard Component 2 - 标准组件（时序电路）.md",
-    "未命名.md",
-    "数学/概率与统计/Probability Distributions - 概率分布.md",
     "数学/未命名",
     "数学/微分几何",
     "其他通识课/生命科学概论/总复习.pdf",

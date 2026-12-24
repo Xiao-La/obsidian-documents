@@ -1,3 +1,6 @@
+---
+ai: true
+---
 ## 几何光学（Geometrical Optics）
 
  **光在介质中的传播**

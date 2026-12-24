@@ -1,3 +1,6 @@
+---
+ai: true
+---
 
 RAM: Random-Access Memory (Volatile)
 ROM: Read-Only Memory (Nonvolatile)

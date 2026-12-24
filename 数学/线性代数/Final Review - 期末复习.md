@@ -1,3 +1,6 @@
+---
+ai: true
+---
 > **不考章节：** 1.7 (Special Matrices), 2.5 (Graphs and Networks), 3.5 (FFT), 5.4 (Differential Equations), 6.4 (Minimum Principles), 6.5 (Finite Element Method)
 
 做题中出现的结论：
